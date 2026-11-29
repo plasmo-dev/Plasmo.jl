@@ -5,16 +5,17 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:svg="http://www.w3.org/2000/svg"
    xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xml:space="preserve"
    version="1.1"
-   viewBox="0 0 760.7975 136.67671"
+   viewBox="0 0 692 142"
    id="svg4217"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
    sodipodi:docname="plasmo3.svg"
-   width="760.79749"
-   height="136.67671"><metadata
+   width="692"
+   height="142"><metadata
      id="metadata4247"><rdf:RDF><cc:Work
          rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><defs
@@ -214,98 +215,27 @@
        id="circle4239-9"
        r="20"
        cy="-21.918945"
-       cx="103.87445" /></g><g
-     id="g10185"
-     transform="translate(3e-5,2.5945)"><text
-   id="text4847-6"
-   y="108.99534"
-   x="190.84784"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="108.99534"
-     x="190.84784"
-     id="tspan4849-3"
-     sodipodi:role="line">P</tspan></text>
-
-
-<text
-   inkscape:transform-center-y="3.602439"
-   inkscape:transform-center-x="72.048781"
-   id="text4847-65"
-   y="108.99534"
-   x="276.22528"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="108.99534"
-     x="276.22528"
-     id="tspan4849-0"
-     sodipodi:role="line">l</tspan></text>
-
-
-<text
-   id="text4847-4"
-   y="107.87034"
-   x="322.63138"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="107.87034"
-     x="322.63138"
-     id="tspan4849-9"
-     sodipodi:role="line">a</tspan></text>
-
-
-<text
-   id="text4847-5"
-   y="107.87034"
-   x="397.63382"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="107.87034"
-     x="397.63382"
-     id="tspan4849-1"
-     sodipodi:role="line">s</tspan></text>
-
-
-<text
-   id="text4847-49"
-   y="108.99534"
-   x="462.43747"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="108.99534"
-     x="462.43747"
-     id="tspan4849-90"
-     sodipodi:role="line">m</tspan></text>
-
-
-<text
-   id="text4847-2"
-   y="107.87034"
-   x="582.61304"
-   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-   xml:space="preserve"><tspan
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:125px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';text-align:start;writing-mode:lr-tb;text-anchor:start"
-     y="107.87034"
-     x="582.61304"
-     id="tspan4849-7"
-     sodipodi:role="line">o</tspan></text>
-
-
-</g><text
-     id="text4847-2-5"
-     y="118.7563"
-     x="619.86749"
-     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:107.19600677px;line-height:0%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:8.93300629px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     xml:space="preserve"
-     transform="scale(1.0461373,0.95589747)"><tspan
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:107.19600677px;line-height:10000%;font-family:'TeX Gyre Bonum';-inkscape-font-specification:'TeX Gyre Bonum, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:8.93300629px"
-       y="118.7563"
-       x="619.86749"
-       id="tspan4849-7-0"
-       sodipodi:role="line">.jl</tspan></text>
+       cx="103.87445" /></g><g id="wordmark" transform="translate(277.033,111.600) scale(1.168)" fill="#000000">
+<defs>
+<path id='g0-15' d='M7.173101 0H20.423412V-12.752179H7.173101V0Z'/>
+<path id='g0-49' d='M6.774595 0H20.423412V-27.995019H24.806974C35.267746-27.995019 40.049813-28.79203 44.134496-31.28269C50.11208-34.968867 53.798257-42.440847 53.798257-50.909091S50.211706-66.351183 43.835616-70.236613C39.651308-72.727273 34.769614-73.62391 25.006227-73.62391H6.774595V0ZM20.423412-41.046077V-60.572852H25.006227C35.466999-60.572852 40.049813-58.480697 40.049813-50.709838C40.049813-44.333748 36.662516-41.046077 24.408468-41.046077H20.423412Z'/>
+<path id='g0-66' d='M2.988792-27.39726C2.988792-10.759651 14.645081 1.295143 30.784558 1.295143C38.555417 1.295143 43.835616-1.195517 49.115816-7.173101V0H61.270237V-55.193026H49.115816V-47.820672C44.533001-53.897883 39.053549-56.488169 31.083437-56.488169C14.744707-56.488169 2.988792-44.234122 2.988792-27.39726ZM16.33873-27.098381C16.33873-37.160648 23.013699-44.333748 32.478207-44.333748S48.71731-37.260274 48.71731-27.198007C48.71731-18.032379 42.739726-10.859278 32.67746-10.859278C23.013699-10.859278 16.33873-17.43462 16.33873-27.098381Z'/>
+<path id='g0-75' d='M1.693649 5.579078V18.430884C12.951432 18.430884 20.423412 11.158157 20.423412-3.686177V-55.193026H7.173101V-3.985056C7.173101 3.785803 6.674969 4.682441 1.693649 5.579078ZM7.272727-63.163138H20.523039V-76.41345H7.272727V-63.163138Z'/>
+<path id='g0-77' d='M5.379826 0H18.630137V-73.62391H5.379826V0Z'/>
+<path id='g0-78' d='M5.379826 0H18.630137V-27.198007C18.630137-40.249066 21.718555-44.333748 29.389788-44.333748C36.363636-44.333748 40.14944-41.145704 40.14944-30.286426V0H53.399751V-27.198007C53.399751-40.348692 57.185554-44.333748 64.557908-44.333748C70.734745-44.333748 74.919054-41.344956 74.919054-30.286426V0H88.169365V-31.880448C88.169365-48.418431 80.398506-56.488169 65.853051-56.488169C58.082192-56.488169 52.60274-53.897883 48.119552-47.920299C44.333748-53.897883 39.452055-56.488169 31.880448-56.488169C25.404732-56.488169 21.419676-54.694894 17.534247-50.012453V-55.193026H5.379826V0Z'/>
+<path id='g0-80' d='M2.988792-27.596513C2.988792-11.656289 16.139477 1.295143 32.278954 1.295143C48.318804 1.295143 61.668742-11.656289 61.668742-27.198007C61.668742-43.636364 48.816936-56.488169 32.179328-56.488169C16.139477-56.488169 2.988792-43.437111 2.988792-27.596513ZM16.33873-27.795766C16.33873-36.861768 23.611457-44.333748 32.278954-44.333748C41.145704-44.333748 48.318804-36.762142 48.318804-27.596513C48.318804-18.331258 41.145704-10.859278 32.37858-10.859278C23.412204-10.859278 16.33873-18.331258 16.33873-27.795766Z'/>
+<path id='g0-84' d='M1.892902-17.534247C3.287671-4.682441 11.158157 1.295143 22.117061 1.295143C33.175592 1.295143 41.843088-6.973848 41.843088-17.534247C41.843088-25.703611 38.057285-30.087173 26.500623-33.673724C17.43462-36.562889 17.135741-36.762142 17.135741-39.651308C17.135741-42.34122 19.327522-44.333748 22.216687-44.333748C25.006227-44.333748 26.799502-42.839352 27.39726-39.950187H40.348692C39.85056-50.311333 31.581569-56.488169 22.216687-56.488169C11.955168-56.488169 3.88543-49.115816 3.88543-39.651308C3.88543-31.581569 8.268991-26.998755 19.227895-23.312578C28.094645-20.323786 28.592777-19.427148 28.592777-16.239103C28.592777-13.150685 26.002491-10.859278 22.615193-10.859278C18.729763-10.859278 16.537983-12.851806 15.242839-17.534247H1.892902Z'/>
+</defs>
+<g id='page1'>
+<use x='-72.000004' y='4.413442' xlink:href='#g0-49'/>
+<use x='-16.20922' y='4.413442' xlink:href='#g0-77'/>
+<use x='7.701117' y='4.413442' xlink:href='#g0-66'/>
+<use x='73.454541' y='4.413442' xlink:href='#g0-84'/>
+<use x='117.290158' y='4.413442' xlink:href='#g0-78'/>
+<use x='210.938975' y='4.413442' xlink:href='#g0-80'/>
+<use x='274.699871' y='4.413442' xlink:href='#g0-15'/>
+<use x='302.595263' y='4.413442' xlink:href='#g0-75'/>
+<use x='328.498128' y='4.413442' xlink:href='#g0-77'/>
+</g>
+</g>
 </svg>
